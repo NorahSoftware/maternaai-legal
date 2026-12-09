@@ -1,6 +1,6 @@
 # Gizlilik Politikası — MaternaAI
 
-**Son güncelleme:** Kasım 2026
+**Son güncelleme:** Aralık 2026
 
 ## 1. Toplanan Bilgiler
 
@@ -12,6 +12,7 @@ MaternaAI, sana en iyi hizmeti sunabilmek için bazı bilgilerini toplar:
 - Uygulamada oluşturduğun içerikler: anı defteri, listeler, randevu notları, su ve bebek hareketi kayıtları, favori isimler, forum gönderileri
 - AI sohbet geçmişi (24 saat sonra otomatik silinir)
 - Cihaz bilgisi: bildirim gönderebilmek için cihazının bildirim kimliği (token)
+- Kullanım istatistikleri: hangi bölümlerin kullanıldığı, uygulamanın nereden indirildiği gibi anonim bilgiler (Google Firebase Analytics)
 
 Uygulama sağlık verisi (nabız, tansiyon, kilo vb.) toplamaz ve sağlık uygulamalarına (Apple Sağlık, Health Connect) bağlanmaz.
 
@@ -40,7 +41,7 @@ AI asistanı ile yaptığın sohbetler Google Gemini API üzerinden işlenir. Da
 
 ## 6. Çerezler ve İzleme
 
-MaternaAI bir mobil uygulamadır, web çerezleri kullanmaz. Reklam veya kullanıcı takibi (izleme) yapılmaz.
+MaternaAI bir mobil uygulamadır, web çerezleri kullanmaz. Uygulamayı geliştirmek için Google Firebase Analytics ile anonim kullanım istatistikleri toplanır (ör. kayıt, tanıtım turunun tamamlanması, paylaşım). Bu istatistiklere adın, e-postan, tarihlerin ya da yazdıkların eklenmez; reklam kimliği toplanmaz ve uygulamalar arası reklam takibi yapılmaz.
 
 ## 7. Çocukların Gizliliği
 
