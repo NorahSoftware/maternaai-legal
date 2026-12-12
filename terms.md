@@ -1,6 +1,6 @@
 # Kullanım Şartları — MaternaAI
 
-**Son güncelleme:** Kasım 2026
+**Son güncelleme:** Aralık 2026
 
 ## 1. Hizmet Kapsamı
 

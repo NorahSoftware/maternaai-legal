@@ -35,6 +35,8 @@ Verilerin Google Firebase Firestore üzerinde şifreli olarak saklanır. Firebas
 
 Anı defterin, listelerin, randevu notların ve günlük kayıtların yalnızca sana aittir ve sadece senin hesabından görüntülenebilir. Topluluk (forum) gönderilerin ve yorumların diğer kullanıcılara açıktır; anonim paylaştığında adın hiçbir yerde saklanmaz ve gösterilmez.
 
+Eş Modu: Yalnızca sen bir davet kodu oluşturup paylaşırsan, bağlanan kişi (en fazla iki kişi) adını, girdiysen bebeğinin adını, gebelik haftanı / tahmini doğum tarihini (ya da bebeğinin yaşını), açtıysan yaklaşan randevularının başlık, tarih ve yerini ve listelerini görür; listelerde işaretleme yapabilir. Randevu soruların ve notların, anı defterin, su ve hareket kayıtların ile sohbetlerin paylaşılmaz. Bağlı kişileri istediğin an kaldırabilir veya Eş Modu'nu tamamen kapatabilirsin.
+
 ## 5. AI Sohbet Verileri
 
 AI asistanı ile yaptığın sohbetler Google Gemini API üzerinden işlenir. Daha uygun yanıtlar için mesajınla birlikte adın ile hamilelik haftan ve tahmini doğum tarihin (ya da bebeğinin yaşı) asistana bağlam olarak gönderilir. Sohbet geçmişin Firestore'da tutulur ancak 24 saat sonra otomatik olarak silinir. Sohbetlerin işlenmesi Google'ın Gemini API kullanım koşullarına tabidir. Asistan sağlık danışmanlığı yapmaz; sohbetlerine kişisel sağlık bilgisi yazmamanı öneririz.
