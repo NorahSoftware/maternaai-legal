@@ -6,7 +6,7 @@
 
 MaternaAI, sana en iyi hizmeti sunabilmek için bazı bilgilerini toplar:
 
-- Hesap bilgileri: Ad soyad, e-posta, profil fotoğrafı
+- Hesap bilgileri: Ad soyad, e-posta, profil fotoğrafı. Kayıt olmadan (misafir olarak) başlarsan ad ve e-posta istenmez; yalnızca rastgele bir hesap kimliği oluşturulur. Misafir hesabını kaydetmeden uygulamayı silersen eklediklerine yeniden erişilemez.
 - Hamilelik bilgileri: Son adet tarihi, tahmini doğum tarihi, hafta bilgisi
 - Bebek bilgisi: Doğum tarihi (girdiğinde)
 - Uygulamada oluşturduğun içerikler: anı defteri, listeler, randevu notları, su ve bebek hareketi kayıtları, favori isimler, forum gönderileri
